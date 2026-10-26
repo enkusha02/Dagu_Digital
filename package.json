@@ -1,0 +1,13 @@
+{
+  "name": "digital-dagu-aims",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Digital Dagu Academic Information Management System - Semera University",
+  "scripts": {
+    "dev:frontend": "npm --prefix frontend run dev",
+    "dev:backend": "npm --prefix backend run dev",
+    "build:frontend": "npm --prefix frontend run build",
+    "start:backend": "npm --prefix backend start",
+    "db:init": "npm --prefix backend run db:init"
+  }
+}

@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    /* Exact colors sampled from the official Samara / Semera University logo */
+    --su-blue: #0064AC;
+    --su-blue-dark: #063D69;
+    --su-green: #1B813E;
+    --su-green-dark: #146330;
+    --su-gold: #F5B025;
+    --su-bg-light: #F3F8FC;
+    --su-text: #1C2B39;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  }
+
+  body {
+    background-color: #FFFFFF;
+    color: #1C2B39;
+    min-height: 100vh;
+  }
+}
